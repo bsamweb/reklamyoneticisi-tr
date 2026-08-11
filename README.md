@@ -1,549 +1,238 @@
-# reklamyoneticisi.tr — SEO Anahtar Kelime → Sayfa Haritası
+# Reklam Yöneticisi
 
-[reklamyoneticisi.tr](https://reklamyoneticisi.tr/) için organik arama odaklı içerik ve landing page mimarisi.
+**[ReklamYöneticisi.tr](https://reklamyoneticisi.tr/)**; işletmeler ile dijital reklam yöneticilerini buluşturan, aynı zamanda **Google Ads, Meta Ads, e-ticaret reklamları, dönüşüm optimizasyonu ve reklam yönetimi** hakkında kapsamlı Türkçe içerikler sunan bir platformdur.
 
-Bu repository'nin SEO amacı; **reklam yöneticisi**, **Google Ads yönetimi**, **Meta Ads yönetimi**, **Instagram reklam yönetimi**, **reklam uzmanı**, **reklam hesabı analizi** ve ilgili uzun kuyruklu aramalardan gelen kullanıcıları doğru sayfaya yönlendirmektir.
+İşletmeler reklam hesapları için analiz talep edebilir; reklam yöneticileri ise uzmanlık alanlarına göre işletmelerle eşleşmek üzere başvurabilir.
 
-> Ana prensip: **1 ana arama niyeti = 1 ana hedef sayfa.** Aynı sorgu için birden fazla güçlü sayfa oluşturup keyword cannibalization yaratılmamalıdır.
-
----
-
-## 1. Ana SEO Landing Page Haritası
-
-| Anahtar kelime kümesi | Arama niyeti | Hedef sayfa |
-|---|---|---|
-| reklam yöneticisi, reklam yöneticisi bul, reklam yöneticisi hizmeti | Hizmet / uzman bulma | [Ana Sayfa](https://reklamyoneticisi.tr/) |
-| google ads yönetimi, google reklam yönetimi, google ads hesap yönetimi | Hizmet | [Google Ads Yönetimi](https://reklamyoneticisi.tr/google-ads-yonetimi) |
-| google ads uzmanı, google reklam uzmanı, adwords uzmanı | Uzman bulma | [Google Ads Uzmanı](https://reklamyoneticisi.tr/google-ads-uzmani) |
-| meta ads yönetimi, meta reklam yönetimi | Hizmet | [Meta Ads Yönetimi](https://reklamyoneticisi.tr/meta-ads-yonetimi) |
-| meta ads uzmanı, meta reklam uzmanı | Uzman bulma | [Meta Ads Uzmanı](https://reklamyoneticisi.tr/meta-ads-uzmani) |
-| instagram reklam yönetimi, instagram reklam yöneticisi | Hizmet | [Instagram Reklam Yönetimi](https://reklamyoneticisi.tr/instagram-reklam-yonetimi) |
-| facebook reklam yönetimi, facebook reklam yöneticisi | Hizmet | [Facebook Reklam Yönetimi](https://reklamyoneticisi.tr/facebook-reklam-yonetimi) |
-| e-ticaret reklam yönetimi, ecommerce reklam yönetimi | Hizmet | [E-Ticaret Reklam Yönetimi](https://reklamyoneticisi.tr/e-ticaret-reklam-yonetimi) |
-| dijital reklam yönetimi, online reklam yönetimi | Hizmet | [Dijital Reklam Yönetimi](https://reklamyoneticisi.tr/dijital-reklam-yonetimi) |
-| reklam uzmanı, dijital reklam uzmanı, performans reklam uzmanı | Uzman bulma | [Reklam Uzmanı](https://reklamyoneticisi.tr/reklam-uzmani) |
-| performans pazarlama uzmanı, performance marketing uzmanı | Uzman bulma | [Performans Pazarlama](https://reklamyoneticisi.tr/performans-pazarlama) |
-| reklam hesabı analizi, google ads hesap analizi, meta ads hesap analizi | Lead / analiz | [Ücretsiz Reklam Analizi](https://reklamyoneticisi.tr/reklam-hesabi-analizi) |
-| reklam danışmanlığı, dijital reklam danışmanlığı | Hizmet | [Reklam Danışmanlığı](https://reklamyoneticisi.tr/reklam-danismanligi) |
-| reklam ajansı, dijital reklam ajansı | Karşılaştırmalı ticari niyet | [Reklam Ajansı](https://reklamyoneticisi.tr/reklam-ajansi) |
+🌐 **Web Sitesi:** [reklamyoneticisi.tr](https://reklamyoneticisi.tr/)
 
 ---
 
-## 2. Google Ads Organik Arama Kümesi
+## Reklam Yönetimi
 
-### Ana landing page
+Profesyonel **[reklam yönetimi](https://reklamyoneticisi.tr/konu/reklam-yonetimi)** yalnızca reklam kampanyası oluşturmak değildir.
 
-**Hedef URL:**  
-https://reklamyoneticisi.tr/google-ads-yonetimi
+Bütçe planlama, kampanya yapısı, anahtar kelime araştırması, hedef kitle seçimi, dönüşüm takibi, kreatif testleri, raporlama ve optimizasyon süreçlerinin birlikte yönetilmesi gerekir.
 
-**Ana kelime:** `google ads yönetimi`
+Reklam yönetimine ilişkin içerikler:
 
-**Destek kelimeler:**
-
-- google reklam yönetimi
-- google ads hesap yönetimi
-- google reklamları yönetimi
-- google ads kampanya yönetimi
-- google reklam kampanyası yönetimi
-- google ads danışmanlığı
-- profesyonel google ads yönetimi
-- google ads hizmeti
-
-### Uzman arayan kullanıcı
-
-**Hedef URL:**  
-https://reklamyoneticisi.tr/google-ads-uzmani
-
-**Hedef kelimeler:**
-
-- google ads uzmanı
-- google reklam uzmanı
-- google ads uzmanı bul
-- adwords uzmanı
-- google reklam danışmanı
-- google ads danışmanı
-- google ads freelancer
-
-### Google Ads bilgi içerikleri
-
-| Arama sorgusu | Hedef içerik |
-|---|---|
-| google ads nedir | `/rehberler/google-ads-nedir` |
-| google ads nasıl verilir | `/rehberler/google-ads-nasil-verilir` |
-| google reklam verme | `/rehberler/google-reklam-verme` |
-| google ads fiyatları | `/rehberler/google-ads-fiyatlari` |
-| google reklam ücretleri | `/rehberler/google-reklam-ucretleri` |
-| google ads bütçesi ne kadar olmalı | `/rehberler/google-ads-butcesi` |
-| google ads anahtar kelime seçimi | `/rehberler/google-ads-anahtar-kelime-secimi` |
-| google ads dönüşüm takibi | `/rehberler/google-ads-donusum-takibi` |
-| google ads kalite puanı | `/rehberler/google-ads-kalite-puani` |
-| google ads optimizasyonu | `/rehberler/google-ads-optimizasyonu` |
-| google ads roas artırma | `/rehberler/google-ads-roas-artirma` |
-| google ads tıklama maliyeti | `/rehberler/google-ads-tiklama-maliyeti` |
-| google ads reklam metni | `/rehberler/google-ads-reklam-metni` |
-| google ads negatif kelimeler | `/rehberler/google-ads-negatif-anahtar-kelimeler` |
-
-Her rehber içeriğinden şu sayfalara contextual internal link verilmelidir:
-
-- [Google Ads Yönetimi](https://reklamyoneticisi.tr/google-ads-yonetimi)
-- [Google Ads Uzmanı](https://reklamyoneticisi.tr/google-ads-uzmani)
-- [Ücretsiz Reklam Analizi](https://reklamyoneticisi.tr/reklam-hesabi-analizi)
+- [Reklam yönetimi](https://reklamyoneticisi.tr/konu/reklam-yonetimi)
+- [Reklam yöneticisi nedir, ne iş yapar?](https://reklamyoneticisi.tr/rehberler/reklam-yoneticisi-nedir-ne-is-yapar)
+- [Reklam yöneticisi nasıl olunur?](https://reklamyoneticisi.tr/nasil-yapilir/reklam-yoneticisi-nasil-olunur)
+- [Reklam yöneticisi ücretleri](https://reklamyoneticisi.tr/karsilastirma/reklam-yoneticisi-ucretleri-model-karsilastirmasi)
+- [Ajans mı, freelance reklam yöneticisi mi, in-house mu?](https://reklamyoneticisi.tr/karsilastirma/reklam-yoneticisi-ajans-mi-freelance-mi-in-house-mu)
+- [Reklam yöneticisi aylık kontrol listesi](https://reklamyoneticisi.tr/faydali-icerikler/reklam-yoneticisi-aylik-kontrol-listesi)
+- [Reklam yönetimi terimleri sözlüğü](https://reklamyoneticisi.tr/faydali-icerikler/reklam-yonetimi-terimleri-sozlugu)
+- [Reklam raporlamasında takip edilmesi gereken KPI'lar](https://reklamyoneticisi.tr/faydali-icerikler/reklam-raporlamasinda-12-kpi)
 
 ---
 
-## 3. Meta Ads / Facebook / Instagram Arama Kümesi
+## Google Ads Yönetimi
 
-### Meta Ads Yönetimi
+Google üzerinde ürün veya hizmet arayan kullanıcılara ulaşmak isteyen işletmeler için **[Google Ads yönetimi](https://reklamyoneticisi.tr/konu/google-ads)** önemli dijital reklam kanallarından biridir.
 
-**Hedef URL:**  
-https://reklamyoneticisi.tr/meta-ads-yonetimi
+ReklamYöneticisi.tr üzerinde hesap kurulumundan bütçe yönetimine, Performance Max kampanyalarından dönüşüm ölçümlemeye kadar farklı seviyelerde Google Ads içerikleri bulunmaktadır.
 
-**Hedef kelimeler:**
+### Google Ads Rehberleri
 
-- meta ads yönetimi
-- meta reklam yönetimi
-- meta reklam yöneticisi
-- meta reklam hizmeti
-- meta ads danışmanlığı
-- facebook instagram reklam yönetimi
-
-### Meta Ads Uzmanı
-
-**Hedef URL:**  
-https://reklamyoneticisi.tr/meta-ads-uzmani
-
-**Hedef kelimeler:**
-
-- meta ads uzmanı
-- meta reklam uzmanı
-- facebook ads uzmanı
-- instagram reklam uzmanı
-- meta reklam danışmanı
-
-### Instagram Reklam Yönetimi
-
-**Hedef URL:**  
-https://reklamyoneticisi.tr/instagram-reklam-yonetimi
-
-**Hedef kelimeler:**
-
-- instagram reklam yönetimi
-- instagram reklam yöneticisi
-- instagram reklam uzmanı
-- instagram reklam danışmanlığı
-- instagram sponsorlu reklam yönetimi
-
-### Facebook Reklam Yönetimi
-
-**Hedef URL:**  
-https://reklamyoneticisi.tr/facebook-reklam-yonetimi
-
-**Hedef kelimeler:**
-
-- facebook reklam yönetimi
-- facebook reklam yöneticisi
-- facebook reklam uzmanı
-- facebook ads yönetimi
-- facebook reklam danışmanlığı
-
-### Meta / Instagram bilgi içerikleri
-
-| Arama sorgusu | Hedef içerik |
-|---|---|
-| meta ads nedir | `/rehberler/meta-ads-nedir` |
-| instagram reklam verme | `/rehberler/instagram-reklam-verme` |
-| instagram reklam fiyatları | `/rehberler/instagram-reklam-fiyatlari` |
-| instagram reklam ücreti | `/rehberler/instagram-reklam-ucretleri` |
-| facebook reklam verme | `/rehberler/facebook-reklam-verme` |
-| facebook reklam fiyatları | `/rehberler/facebook-reklam-fiyatlari` |
-| meta pixel kurulumu | `/rehberler/meta-pixel-kurulumu` |
-| meta ads optimizasyonu | `/rehberler/meta-ads-optimizasyonu` |
-| meta ads hedef kitle | `/rehberler/meta-ads-hedef-kitle` |
-| instagram reklam hedefleme | `/rehberler/instagram-reklam-hedefleme` |
-| meta ads roas artırma | `/rehberler/meta-ads-roas-artirma` |
+- [Google Ads yönetimi](https://reklamyoneticisi.tr/konu/google-ads)
+- [Google Ads hesabı nasıl açılır?](https://reklamyoneticisi.tr/nasil-yapilir/google-ads-hesabi-nasil-acilir)
+- [Google Ads bütçesi nasıl yönetilir?](https://reklamyoneticisi.tr/rehberler/google-ads-butcesi-nasil-yonetilir)
+- [Google Ads kampanya optimizasyonu](https://reklamyoneticisi.tr/rehberler/google-ads-kampanya-optimizasyonu-7-etkili-yontem)
+- [Google Ads dönüşüm takibi nasıl kurulur?](https://reklamyoneticisi.tr/nasil-yapilir/google-ads-donusum-takibi-nasil-kurulur)
+- [Performance Max mı Arama Kampanyası mı?](https://reklamyoneticisi.tr/karsilastirma/performance-max-mi-arama-kampanyasi-mi)
+- [Google Ads mi Meta Ads mi?](https://reklamyoneticisi.tr/karsilastirma/google-ads-mi-meta-ads-mi)
 
 ---
 
-## 4. E-Ticaret Reklamları
+## Meta Ads Yönetimi
 
-**Ana hedef URL:**  
-https://reklamyoneticisi.tr/e-ticaret-reklam-yonetimi
+Facebook ve Instagram üzerinde reklam veren işletmeler için hazırlanan **[Meta Ads yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)** içerikleri; kampanya kurulumu, reklam bütçesi, kreatifler, ölçeklendirme ve ROAS optimizasyonunu kapsar.
 
-**Anahtar kelimeler:**
+### Facebook ve Instagram Reklamları
 
-- e-ticaret reklam yönetimi
-- e ticaret reklamları
-- ecommerce reklam yönetimi
-- e-ticaret google ads
-- e-ticaret meta ads
-- e-ticaret reklam uzmanı
-- e-ticaret performans pazarlama
-- satış odaklı reklam yönetimi
-- online mağaza reklamları
-
-### Destek içerikleri
-
-| Arama sorgusu | Hedef içerik |
-|---|---|
-| e-ticaret reklam bütçesi | `/rehberler/e-ticaret-reklam-butcesi` |
-| e-ticaret için google ads | `/rehberler/e-ticaret-google-ads` |
-| e-ticaret için meta ads | `/rehberler/e-ticaret-meta-ads` |
-| google shopping reklamları | `/rehberler/google-shopping-reklamlari` |
-| performance max e-ticaret | `/rehberler/performance-max-e-ticaret` |
-| ürün reklamları nasıl verilir | `/rehberler/urun-reklamlari` |
-| e-ticaret roas artırma | `/rehberler/e-ticaret-roas-artirma` |
-| sepete ekleme reklamı | `/rehberler/sepete-ekleme-reklamlari` |
-| remarketing nedir | `/rehberler/remarketing-nedir` |
+- [Meta Ads yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)
+- [Instagram reklam yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)
+- [Facebook reklam yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)
+- [Meta Ads kampanya kurulumu](https://reklamyoneticisi.tr/rehberler/meta-ads-yonetici-paneli-kampanya-kurulumu)
+- [Meta Ads ROAS artırma yöntemleri](https://reklamyoneticisi.tr/stratejiler/meta-adste-roas-artirmanin-7-yolu)
+- [Meta Ads bütçe ölçeklendirme vaka analizi](https://reklamyoneticisi.tr/vaka-analizleri/vaka-analizi-meta-adste-butce-olceklendirme)
 
 ---
 
-## 5. Reklam Maliyeti ve Fiyat Aramaları
+## Google Ads mi Meta Ads mi?
 
-Fiyat sorguları yüksek ticari niyet taşır. Bilgi içerikleri doğrudan hizmet sayfalarına bağlanmalıdır.
+Google Ads ve Meta Ads aynı kullanıcı davranışını hedeflemez.
 
-| Anahtar kelime | Hedef URL |
-|---|---|
-| reklam yönetimi fiyatları | `/rehberler/reklam-yonetimi-fiyatlari` |
-| reklam yönetimi ücreti | `/rehberler/reklam-yonetimi-fiyatlari` |
-| google ads yönetim ücreti | `/rehberler/google-ads-yonetim-ucreti` |
-| google ads fiyatları | `/rehberler/google-ads-fiyatlari` |
-| google reklam maliyeti | `/rehberler/google-reklam-maliyeti` |
-| instagram reklam fiyatları | `/rehberler/instagram-reklam-fiyatlari` |
-| instagram reklam maliyeti | `/rehberler/instagram-reklam-maliyeti` |
-| facebook reklam fiyatları | `/rehberler/facebook-reklam-fiyatlari` |
-| meta ads maliyeti | `/rehberler/meta-ads-maliyeti` |
+Hangi platformun işletmeniz için daha uygun olduğunu anlamak için:
 
-Bu içeriklerin CTA'sı:
+➡️ **[Google Ads mi Meta Ads mi? İşletmenize Göre Karşılaştırma](https://reklamyoneticisi.tr/karsilastirma/google-ads-mi-meta-ads-mi)**
 
-**“Reklam hesabınızı ücretsiz analiz ettirin.”**  
-→ https://reklamyoneticisi.tr/reklam-hesabi-analizi
+Google Ads, Meta Ads ve diğer reklam kanallarıyla ilgili karşılaştırmaların tamamına:
+
+➡️ **[Reklam Yönetimi Karşılaştırmaları](https://reklamyoneticisi.tr/karsilastirma)**
+
+sayfasından ulaşabilirsiniz.
 
 ---
 
-## 6. Reklam Hesabı Analizi / Audit Aramaları
+## E-Ticaret Reklam Yönetimi
 
-**Hedef URL:**  
-https://reklamyoneticisi.tr/reklam-hesabi-analizi
+E-ticaret sitelerinde reklam performansı yalnızca reklam harcaması veya ciro üzerinden değerlendirilmemelidir.
 
-**Hedef kelimeler:**
+Ürün feed'leri, katalog kampanyaları, dönüşüm oranı, ROAS, ürün marjları ve ölçeklendirme stratejileri birlikte değerlendirilmelidir.
 
-- reklam hesabı analizi
-- ücretsiz reklam analizi
-- google ads hesap analizi
-- google ads audit
-- meta ads hesap analizi
-- meta ads audit
-- reklam hesabı kontrolü
-- reklam kampanyası analizi
-- reklam performans analizi
-- reklam hesabı denetimi
+E-ticarete özel içerikler:
 
-Bu sayfa doğrudan lead generation sayfası olmalıdır.
+- [E-ticaret reklam yönetimi](https://reklamyoneticisi.tr/konu/e-ticaret)
+- [E-ticarette reklam performansını artırma](https://reklamyoneticisi.tr/stratejiler/e-ticarette-reklam-performansini-artirmanin-10-ipucu)
+- [E-ticarette ROAS artırma vaka analizi](https://reklamyoneticisi.tr/vaka-analizleri/vaka-analizi-e-ticarette-roas-3-kata-cikti)
 
 ---
 
-## 7. Problem Odaklı Aramalar
+## Dönüşüm Optimizasyonu
 
-Problem sorgularından gelen kullanıcılar önce çözüm içeriğine, daha sonra analiz/hizmet sayfasına yönlendirilmelidir.
+Reklamdan trafik elde etmek tek başına yeterli değildir.
 
-| Kullanıcının araması | Hedef içerik |
-|---|---|
-| google ads reklamım gösterilmiyor | `/rehberler/google-ads-reklam-gosterilmiyor` |
-| google ads tıklama var satış yok | `/rehberler/google-ads-tiklama-var-satis-yok` |
-| google ads çok para harcıyor | `/rehberler/google-ads-butce-sorunlari` |
-| google ads dönüşüm yok | `/rehberler/google-ads-donusum-yok` |
-| instagram reklamı satış getirmiyor | `/rehberler/instagram-reklami-satis-getirmiyor` |
-| instagram reklamı çalışmıyor | `/rehberler/instagram-reklami-calismiyor` |
-| facebook reklam hesabı performansı düştü | `/rehberler/facebook-reklam-performansi-dustu` |
-| meta ads satış gelmiyor | `/rehberler/meta-ads-satis-gelmiyor` |
-| reklam maliyetleri neden arttı | `/rehberler/reklam-maliyetleri-neden-artti` |
-| roas neden düştü | `/rehberler/roas-neden-dustu` |
+Reklam tıklamalarının satışa, başvuruya, rezervasyona veya potansiyel müşteriye dönüşmesi gerekir.
 
-Her problem içeriğinin sonunda:
+Bu nedenle **[dönüşüm optimizasyonu](https://reklamyoneticisi.tr/konu/donusum)** reklam yönetiminin önemli parçalarından biridir.
 
-→ [Reklam Hesabı Analizi](https://reklamyoneticisi.tr/reklam-hesabi-analizi)  
-→ [Reklam Yöneticisi Bul](https://reklamyoneticisi.tr/)
+### Dönüşüm ve Ölçümleme
+
+- [Dönüşüm optimizasyonu](https://reklamyoneticisi.tr/konu/donusum)
+- [Google Ads dönüşüm takibi](https://reklamyoneticisi.tr/nasil-yapilir/google-ads-donusum-takibi-nasil-kurulur)
+- [Dönüşüm odaklı landing page oluşturma](https://reklamyoneticisi.tr/stratejiler/donusum-odakli-landing-page-nasil-olusturulur)
+- [Remarketing ve yeniden pazarlama stratejileri](https://reklamyoneticisi.tr/stratejiler/yeniden-pazarlama-remarketing-stratejileri)
+- [GA4, CAPI ve reklamlarda ölçümleme](https://reklamyoneticisi.tr/faydali-icerikler/cerezsiz-donemde-reklam-olcumleme)
 
 ---
 
-## 8. Karşılaştırma Aramaları
+## ROAS ve Reklam Performansı
 
-Karşılaştırma sorguları satın alma kararına yakın kullanıcıları yakalar.
+Reklam kampanyalarının başarısını ölçerken yalnızca tıklama veya gösterim sayılarına bakmak yeterli değildir.
 
-| Anahtar kelime | Hedef sayfa |
-|---|---|
-| google ads mi meta ads mi | `/karsilastirma/google-ads-vs-meta-ads` |
-| google ads mi instagram reklam mı | `/karsilastirma/google-ads-vs-instagram-reklamlari` |
-| reklam ajansı mı freelancer mı | `/karsilastirma/reklam-ajansi-vs-freelancer` |
-| reklam uzmanı mı ajans mı | `/karsilastirma/reklam-uzmani-vs-ajans` |
-| meta ads mi tiktok ads mi | `/karsilastirma/meta-ads-vs-tiktok-ads` |
-| seo mu google ads mi | `/karsilastirma/seo-vs-google-ads` |
-| google search ads vs performance max | `/karsilastirma/search-ads-vs-performance-max` |
+ROAS, dönüşüm maliyeti, dönüşüm oranı ve işletmeye sağlanan gerçek değer birlikte değerlendirilmelidir.
 
----
+ROAS ve reklam performansıyla ilgili öne çıkan içerikler:
 
-## 9. Şehir Bazlı Yerel Aramalar
-
-Yerel ticari aramalar için ayrı şehir landing page'leri oluşturulabilir.
-
-### URL kalıbı
-
-`/{sehir}-reklam-yoneticisi`
-
-### Öncelikli şehirler
-
-- `/istanbul-reklam-yoneticisi`
-- `/ankara-reklam-yoneticisi`
-- `/izmir-reklam-yoneticisi`
-- `/bursa-reklam-yoneticisi`
-- `/antalya-reklam-yoneticisi`
-- `/konya-reklam-yoneticisi`
-- `/adana-reklam-yoneticisi`
-- `/gaziantep-reklam-yoneticisi`
-- `/samsun-reklam-yoneticisi`
-- `/kocaeli-reklam-yoneticisi`
-
-### Örnek hedef kelimeler
-
-İstanbul sayfası:
-
-- istanbul reklam yöneticisi
-- istanbul google ads uzmanı
-- istanbul reklam uzmanı
-- istanbul meta ads uzmanı
-- istanbul dijital reklam danışmanı
-
-Aynı yapı diğer şehirlerde şehir adı değiştirilerek uygulanabilir.
-
-> Şehir sayfaları otomatik olarak sadece şehir adı değiştirilmiş kopyalar olmamalı; yerel içerik, sektör örnekleri, hizmet kapsamı ve özgün FAQ bulunmalıdır.
+- [Meta Ads'te ROAS nasıl artırılır?](https://reklamyoneticisi.tr/stratejiler/meta-adste-roas-artirmanin-7-yolu)
+- [E-ticarette ROAS nasıl artırılır?](https://reklamyoneticisi.tr/vaka-analizleri/vaka-analizi-e-ticarette-roas-3-kata-cikti)
+- [Google Ads bütçe optimizasyonu](https://reklamyoneticisi.tr/rehberler/google-ads-butcesi-nasil-yonetilir)
+- [Reklam raporlamasında 12 önemli KPI](https://reklamyoneticisi.tr/faydali-icerikler/reklam-raporlamasinda-12-kpi)
 
 ---
 
-## 10. Sektör Bazlı Aramalar
+## Reklam Yönetimi Rehberleri
 
-### URL kalıbı
+Kampanya kurulumu, reklam bütçesi, hesap yönetimi ve optimizasyon konularını ayrıntılı öğrenmek için:
 
-`/sektor/{sektor}-reklam-yonetimi`
+➡️ **[Reklam Yönetimi Rehberleri](https://reklamyoneticisi.tr/rehberler)**
 
-| Arama kümesi | Hedef URL |
-|---|---|
-| emlak reklam yönetimi | `/sektor/emlak-reklam-yonetimi` |
-| klinik reklam yönetimi | `/sektor/klinik-reklam-yonetimi` |
-| diş kliniği reklamları | `/sektor/dis-klinigi-reklam-yonetimi` |
-| güzellik merkezi reklamları | `/sektor/guzellik-merkezi-reklam-yonetimi` |
-| restoran reklamları | `/sektor/restoran-reklam-yonetimi` |
-| otel reklamları | `/sektor/otel-reklam-yonetimi` |
-| avukat reklam yönetimi | `/sektor/avukat-reklam-yonetimi` |
-| eğitim kurumu reklamları | `/sektor/egitim-reklam-yonetimi` |
-| otomotiv reklamları | `/sektor/otomotiv-reklam-yonetimi` |
-| mobilya reklamları | `/sektor/mobilya-reklam-yonetimi` |
-| tekstil reklamları | `/sektor/tekstil-reklam-yonetimi` |
-| saas reklam yönetimi | `/sektor/saas-reklam-yonetimi` |
+Adım adım uygulamalı içerikler için:
+
+➡️ **[Reklam Yönetimi Nasıl Yapılır?](https://reklamyoneticisi.tr/nasil-yapilir)**
 
 ---
 
-## 11. Kavram / Bilgi Merkezi
+## Dijital Reklam Stratejileri
 
-Top-of-funnel organik trafik için yüksek kapsama sahip bilgi merkezi oluşturulmalıdır.
+Kanal seçimi, reklam bütçesinin dağıtılması, yeniden pazarlama, ölçeklendirme ve dönüşüm hunisi gibi daha kapsamlı konular:
 
-### URL kalıbı
-
-`/sozluk/{terim}`
-
-Örnekler:
-
-- `/sozluk/cpc-nedir`
-- `/sozluk/cpm-nedir`
-- `/sozluk/ctr-nedir`
-- `/sozluk/roas-nedir`
-- `/sozluk/roi-nedir`
-- `/sozluk/cpa-nedir`
-- `/sozluk/donusum-orani-nedir`
-- `/sozluk/remarketing-nedir`
-- `/sozluk/retargeting-nedir`
-- `/sozluk/reklam-gosterimi-nedir`
-- `/sozluk/kalite-puani-nedir`
-- `/sozluk/performance-max-nedir`
-
-Bu sayfalar ilgili rehberlere ve ticari landing page'lere internal link vermelidir.
+➡️ **[Dijital Reklam Stratejileri](https://reklamyoneticisi.tr/stratejiler)**
 
 ---
 
-## 12. İç Linkleme Akışı
+## Reklam Vaka Analizleri
 
-```text
-Google Organik Arama
-        ↓
-Bilgi / Problem / Karşılaştırma İçeriği
-        ↓
-İlgili Ana Hizmet Sayfası
-        ↓
-Reklam Hesabı Analizi
-        ↓
-Reklam Yöneticisi Eşleştirme
-```
+Gerçek reklam hesaplarında uygulanan optimizasyon ve büyüme çalışmalarını incelemek için:
 
-Örnek:
+➡️ **[Reklam Yönetimi Vaka Analizleri](https://reklamyoneticisi.tr/vaka-analizleri)**
 
-```text
-"google ads tıklama var satış yok"
-        ↓
-/rehberler/google-ads-tiklama-var-satis-yok
-        ↓
-/google-ads-yonetimi
-        ↓
-/reklam-hesabi-analizi
-```
-
-Başka bir örnek:
-
-```text
-"instagram reklam fiyatları"
-        ↓
-/rehberler/instagram-reklam-fiyatlari
-        ↓
-/instagram-reklam-yonetimi
-        ↓
-/reklam-hesabi-analizi
-```
+Vaka analizlerinde Google Ads, Meta Ads, e-ticaret ve dönüşüm optimizasyonuna ilişkin uygulamalar ele alınmaktadır.
 
 ---
 
-## 13. Anchor Text Stratejisi
+## Faydalı Reklam Yönetimi İçerikleri
 
-İç linklerde sadece `buraya tıklayın` kullanılmamalıdır.
+Reklam yöneticilerinin ve reklam veren işletmelerin günlük çalışmalarında kullanabileceği kontrol listeleri, sözlükler, KPI'lar ve ölçümleme içerikleri:
 
-Tercih edilen anchor örnekleri:
-
-- Google Ads yönetimi
-- Google Ads uzmanı
-- Meta Ads yönetimi
-- Instagram reklam yönetimi
-- reklam yöneticisi
-- reklam hesabı analizi
-- ücretsiz reklam analizi
-- e-ticaret reklam yönetimi
-- reklam bütçesi yönetimi
-- reklam performansını artırma
-
-Anchor kullanımı doğal olmalı; her içerikte aynı exact-match anchor tekrar edilmemelidir.
+➡️ **[Reklam Yöneticisi İçin Faydalı İçerikler](https://reklamyoneticisi.tr/faydali-icerikler)**
 
 ---
 
-## 14. Öncelik Sırası
+## Şehrinize Göre Reklam Yöneticisi
 
-İlk etapta oluşturulması / güçlendirilmesi önerilen sayfalar:
+ReklamYöneticisi.tr üzerinde Türkiye'deki şehirler için yerel reklam yönetimi sayfaları da bulunmaktadır.
 
-1. `/` → **reklam yöneticisi**
-2. `/google-ads-yonetimi` → **google ads yönetimi**
-3. `/google-ads-uzmani` → **google ads uzmanı**
-4. `/meta-ads-yonetimi` → **meta ads yönetimi**
-5. `/instagram-reklam-yonetimi` → **instagram reklam yönetimi**
-6. `/reklam-hesabi-analizi` → **reklam hesabı analizi**
-7. `/e-ticaret-reklam-yonetimi` → **e-ticaret reklam yönetimi**
-8. `/reklam-uzmani` → **reklam uzmanı**
-9. `/rehberler/google-ads-fiyatlari` → **google ads fiyatları**
-10. `/rehberler/instagram-reklam-fiyatlari` → **instagram reklam fiyatları**
-11. `/rehberler/google-ads-nasil-verilir` → **google ads nasıl verilir**
-12. `/rehberler/instagram-reklam-verme` → **instagram reklam verme**
-13. `/karsilastirma/google-ads-vs-meta-ads` → **google ads mi meta ads mi**
-14. Şehir sayfaları
-15. Sektör sayfaları
+- [İstanbul reklam yöneticisi](https://reklamyoneticisi.tr/reklam-yoneticisi/istanbul)
+- [Ankara reklam yöneticisi](https://reklamyoneticisi.tr/reklam-yoneticisi/ankara)
+- [İzmir reklam yöneticisi](https://reklamyoneticisi.tr/reklam-yoneticisi/izmir)
+- [Bursa reklam yöneticisi](https://reklamyoneticisi.tr/reklam-yoneticisi/bursa)
+- [Antalya reklam yöneticisi](https://reklamyoneticisi.tr/reklam-yoneticisi/antalya)
+- [Türkiye'de reklam yöneticisi – 81 il](https://reklamyoneticisi.tr/reklam-yoneticisi)
 
 ---
 
-## 15. Keyword Cannibalization Kuralları
+## Popüler Organik Arama Konuları
 
-Aynı niyetteki kelimeler tek sayfada birleştirilmelidir.
+### Reklam Yöneticisi
 
-### Doğru
+- [reklam yöneticisi](https://reklamyoneticisi.tr/)
+- [reklam yönetimi](https://reklamyoneticisi.tr/konu/reklam-yonetimi)
+- [reklam yöneticisi ne iş yapar](https://reklamyoneticisi.tr/rehberler/reklam-yoneticisi-nedir-ne-is-yapar)
+- [reklam yöneticisi ücretleri](https://reklamyoneticisi.tr/karsilastirma/reklam-yoneticisi-ucretleri-model-karsilastirmasi)
+- [reklam yöneticisi nasıl olunur](https://reklamyoneticisi.tr/nasil-yapilir/reklam-yoneticisi-nasil-olunur)
+- [freelance reklam yöneticisi](https://reklamyoneticisi.tr/karsilastirma/reklam-yoneticisi-ajans-mi-freelance-mi-in-house-mu)
 
-```text
-google ads yönetimi
-+ google reklam yönetimi
-+ google ads hesap yönetimi
-        ↓
-/google-ads-yonetimi
-```
+### Google Ads
 
-### Yanlış
+- [Google Ads yönetimi](https://reklamyoneticisi.tr/konu/google-ads)
+- [Google Ads hesabı açma](https://reklamyoneticisi.tr/nasil-yapilir/google-ads-hesabi-nasil-acilir)
+- [Google Ads bütçe yönetimi](https://reklamyoneticisi.tr/rehberler/google-ads-butcesi-nasil-yonetilir)
+- [Google Ads optimizasyonu](https://reklamyoneticisi.tr/rehberler/google-ads-kampanya-optimizasyonu-7-etkili-yontem)
+- [Google Ads dönüşüm takibi](https://reklamyoneticisi.tr/nasil-yapilir/google-ads-donusum-takibi-nasil-kurulur)
+- [Performance Max](https://reklamyoneticisi.tr/karsilastirma/performance-max-mi-arama-kampanyasi-mi)
 
-```text
-/google-ads-yonetimi
-/google-reklam-yonetimi
-/google-ads-hesap-yonetimi
-```
+### Meta Ads
 
-Aynı arama niyeti için üç ayrı sayfa açmak yerine güçlü tek bir landing page tercih edilmelidir.
+- [Meta Ads yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)
+- [Facebook reklam yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)
+- [Instagram reklam yönetimi](https://reklamyoneticisi.tr/konu/meta-ads)
+- [Meta Ads kampanya kurulumu](https://reklamyoneticisi.tr/rehberler/meta-ads-yonetici-paneli-kampanya-kurulumu)
+- [Meta Ads ROAS artırma](https://reklamyoneticisi.tr/stratejiler/meta-adste-roas-artirmanin-7-yolu)
 
----
+### E-Ticaret ve Dönüşüm
 
-## 16. Ana Sayfanın SEO Hedefi
-
-### Primary keyword
-
-**reklam yöneticisi**
-
-### Secondary keywords
-
-- reklam yöneticisi bul
-- dijital reklam yöneticisi
-- reklam uzmanı
-- reklam yönetimi
-- online reklam yönetimi
-- google reklam yöneticisi
-- meta reklam yöneticisi
-
-### Önerilen Title
-
-```text
-Reklam Yöneticisi Bul | Google Ads & Meta Ads Yönetimi
-```
-
-### Önerilen Meta Description
-
-```text
-Google Ads, Meta Ads ve e-ticaret reklamlarınız için deneyimli reklam yöneticileriyle eşleşin. Reklam hesabınızı ücretsiz analiz ettirin.
-```
+- [e-ticaret reklam yönetimi](https://reklamyoneticisi.tr/konu/e-ticaret)
+- [dönüşüm optimizasyonu](https://reklamyoneticisi.tr/konu/donusum)
+- [landing page optimizasyonu](https://reklamyoneticisi.tr/stratejiler/donusum-odakli-landing-page-nasil-olusturulur)
+- [remarketing](https://reklamyoneticisi.tr/stratejiler/yeniden-pazarlama-remarketing-stratejileri)
+- [ROAS artırma](https://reklamyoneticisi.tr/stratejiler/meta-adste-roas-artirmanin-7-yolu)
+- [reklam ölçümleme](https://reklamyoneticisi.tr/faydali-icerikler/cerezsiz-donemde-reklam-olcumleme)
 
 ---
 
-## 17. Dönüşüm Hedefi
+## İşletmeler İçin
 
-SEO trafiğinin son hedefi yalnızca sayfa görüntüleme değildir.
+Dijital reklam hesabınızın performansını değerlendirmek veya işletmenize uygun bir reklam yöneticisi bulmak için:
 
-Ana dönüşüm akışı:
-
-```text
-ORGANİK TRAFİK
-    ↓
-REHBER / LANDING PAGE
-    ↓
-ÜCRETSİZ REKLAM ANALİZİ
-    ↓
-REKLAM YÖNETİCİSİ EŞLEŞTİRME
-```
-
-Ana CTA:
-
-**Reklam Hesabını Ücretsiz Analiz Ettir**  
-https://reklamyoneticisi.tr/reklam-hesabi-analizi
-
-İkincil CTA:
-
-**Reklam Yöneticisi Bul**  
-https://reklamyoneticisi.tr/
+👉 **[ReklamYöneticisi.tr üzerinden ücretsiz reklam analizi alın](https://reklamyoneticisi.tr/)**
 
 ---
 
-## Canlı Site
+## Reklam Yöneticileri İçin
 
-https://reklamyoneticisi.tr/
+Google Ads, Meta Ads veya diğer performans reklam kanallarında uzmanlığınız varsa **ReklamYöneticisi.tr** üzerinden başvurarak uygun işletmelerle eşleşebilirsiniz.
 
-## Repository Description
+👉 **[Reklam yöneticisi olarak başvurun](https://reklamyoneticisi.tr/)**
 
-> reklamyoneticisi.tr — Google Ads, Meta Ads ve dijital reklam yönetimi aramalarını hedefleyen; işletmeleri reklam yöneticileriyle buluşturan SEO ve içerik platformu.
+---
 
-## GitHub Topics
+## ReklamYöneticisi.tr
 
-`google-ads` `meta-ads` `digital-marketing` `advertising` `seo` `reklam-yonetimi` `performance-marketing` `lead-generation` `turkish`
+Google Ads'ten Meta Ads'e, e-ticaret reklamlarından dönüşüm optimizasyonuna kadar dijital reklam yönetimi hakkında Türkçe rehberler, stratejiler, karşılaştırmalar ve vaka analizleri.
+
+**Reklamınızı yayınlamak kolaydır. Doğru yönetmek fark yaratır.**
+
+🌐 **[https://reklamyoneticisi.tr/](https://reklamyoneticisi.tr/)**
